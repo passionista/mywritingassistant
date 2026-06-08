@@ -1,5 +1,5 @@
 def main():
-    print("Hello from askmydocs!")
+    print("Hello from mywritingassistant!")
 
 
 if __name__ == "__main__":
